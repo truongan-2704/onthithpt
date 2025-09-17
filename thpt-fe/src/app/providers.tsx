@@ -8,7 +8,7 @@ export function AppProviders({ children }: { children: ReactNode }) {
       new QueryClient({
         defaultOptions: {
           queries: { retry: 1, refetchOnWindowFocus: false },
-          mutations: { retry: 0 },
+          mutations: { retry: 0 }, 
         },
       }),
   );
